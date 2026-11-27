@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt — Real Black Friday Deals, Checked 27 Nov 2026</title>
+<meta name="description" content="36 real Black Friday deals, each price checked by hand on 27 Nov 2026 at the store itself. Search, filter and sort. No fake discounts.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="kicker">BLACK FRIDAY &middot; 27 NOV 2026</p>
+    <h1>DealHunt</h1>
+    <p class="sub">Every price was read from the store&rsquo;s own product page on 27 Nov 2026. A deal only counts when the sale price is really below the usual price.</p>
+    <div class="stats" id="stats" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="toolbar" aria-label="Find a deal">
+    <label class="search">
+      <span class="sr">Search deals</span>
+      <input id="q" type="search" placeholder="Search a product, e.g. AirPods, OLED&hellip;" autocomplete="off">
+    </label>
+    <div class="picks">
+      <label>Category
+        <select id="cat"></select>
+      </label>
+      <label>Store
+        <select id="store"></select>
+      </label>
+      <label>Min. discount
+        <select id="mindisc">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="40">40% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="disc">Biggest discount %</option>
+          <option value="save">Biggest saving ($)</option>
+          <option value="low">Lowest price</option>
+          <option value="high">Highest price</option>
+          <option value="az">Name A&ndash;Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section class="legend" aria-label="What the verdict means">
+    <strong>How to read a verdict:</strong>
+    <span><i class="chip newlow">NEW LOW</i> lowest price we have ever seen for it</span>
+    <span><i class="chip big">BIG DEAL</i> 50% off or more</span>
+    <span><i class="chip strong">STRONG DEAL</i> 30&ndash;49% off</span>
+    <span><i class="chip good">GOOD DEAL</i> 15&ndash;29% off</span>
+    <span><i class="chip routine">ROUTINE SALE</i> under 15% off &mdash; a small cut, not a bargain</span>
+  </section>
+
+  <section class="grid" id="grid" aria-live="polite"></section>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a shorter word, or clear a filter.</p>
+</main>
+
+<footer class="wrap">
+  <h2>How every price was checked</h2>
+  <p>On 27 Nov 2026 we opened each product at its store and wrote down the sale price and the usual price the store showed. Amazon prices come from the MacRumors and 9to5Mac Black Friday roundups (updated 26 Nov 2026), which link straight to the Amazon product page. Best Buy, Dyson, Roborock and Walmart prices were read from those stores&rsquo; own product pages; the Google Nest Wifi Pro price was read on the Google Store and cross-checked on 25 Nov 2026. A discount is only listed when the store or its cited source showed both prices. Prices can change after we checked &mdash; the store link on each card is the place to confirm before you buy.</p>
+  <p class="fine">DealHunt is an independent deal list. It is not run by Amazon, Best Buy, Google, Dyson, Roborock or Walmart, and it is not an ad. Store names are used only to say where each deal was found.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="render.js"></script>
+<script src="filters.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
